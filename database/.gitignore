@@ -1,0 +1,37 @@
+*.sqlite*
+# Laravel
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/app/*
+/storage/framework/*
+/storage/logs/*
+/bootstrap/cache/*
+.env
+.env.backup
+.env.local
+
+# Laravel testing
+.phpunit.result.cache
+
+# Compilación frontend (React + Vite)
+/public/build
+/public/hot
+/public/mix-manifest.json
+/public/js
+/public/css
+
+# Archivos del editor
+*.log
+*.cache
+*.swp
+*.swo
+*.idea
+.vscode
+*.DS_Store
+
+# Composer / NPM lock opcionales (si no quieres bloquear versiones, pero normalmente sí se suben)
+/package-lock.json
+/yarn.lock
+/pnpm-lock.yaml
